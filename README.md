@@ -4,6 +4,11 @@ Repository khusus notebook training, eksperimen, dan dokumentasi model **YOLOv8n
 
 > **Catatan:** Folder dataset gambar (`Dataset V3/`, `datasets/`, `photo-dataset/`) serta bobot model (`*.pt`, `runs/`) sengaja di-ignore dari Git agar repo tetap ringan. Simpan arsip dataset di Google Drive / Hugging Face Private.
 
+## Tautan Cepat
+- [Onboarding Label Studio](docs/ONBOARDING_LABEL_STUDIO.md) — setup, XML 6 kelas, aturan anotasi, & export `YOLO with Images`
+- [Notebook Training Lokal (`train_local.ipynb`)](notebooks/local/train_local.ipynb) — pipeline v3 (`MD5` split + fine-tune + deep diagnostics)
+- [Rangkuman Sistem RVM v1](docs/rangkuman_sistem_rvm_v1.md) — catatan arsitektur sistem
+
 ## Struktur Repo
 
 ```text
