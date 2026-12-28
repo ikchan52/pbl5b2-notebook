@@ -6,6 +6,7 @@ Repository khusus notebook training, eksperimen, dan dokumentasi model **YOLOv8n
 
 ## Tautan Cepat
 - [Dataset Google Drive (`Dataset V3` + Arsip)](https://drive.google.com/drive/folders/1mPpEMjiGfMVeQfmXKGEaZwpB874Ra-dE?usp=sharing) — download & ekstrak ke root repo sebagai `Dataset V3/`
+- [Weights Google Drive (`best.pt` v2 & v3)](https://drive.google.com/drive/folders/1_0UrkWRgoKJpQxJdIXAyKnPKLJXlx5cR?usp=sharing) — arsip bobot model hasil training
 - [Onboarding Label Studio](docs/ONBOARDING_LABEL_STUDIO.md) — setup, XML 6 kelas, aturan anotasi, & export `YOLO with Images`
 - [Notebook Training Lokal (`train_local.ipynb`)](notebooks/local/train_local.ipynb) — pipeline v3 (`MD5` split + fine-tune + deep diagnostics)
 - [Rangkuman Sistem RVM v1](docs/rangkuman_sistem_rvm_v1.md) — catatan arsitektur sistem
