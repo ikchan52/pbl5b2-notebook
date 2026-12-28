@@ -16,6 +16,7 @@ pbl5b2-notebook/
 │       ├── inference.ipynb
 │       └── scrap.ipynb
 ├── docs/
+│   ├── ONBOARDING_LABEL_STUDIO.md   # Panduan setup, aturan anotasi & export YOLO Label Studio
 │   ├── aturan_konversi_poin_mesin_rvm.xlsx
 │   └── rangkuman_sistem_rvm_v1.md
 ├── requirements.txt
