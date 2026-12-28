@@ -1,0 +1,13 @@
+# RVM YOLOv8n Training Environment (Python 3.10–3.14)
+# Catatan GPU NVIDIA: install PyTorch CUDA dulu jika diperlukan, contoh:
+# pip install torch torchvision --index-url https://download.pytorch.org/whl/cu124
+
+ultralytics>=8.3.0
+torch>=2.2.0
+torchvision>=0.17.0
+scikit-learn>=1.4.0
+pyyaml>=6.0.1
+opencv-python>=4.9.0
+matplotlib>=3.8.0
+ipykernel>=6.29.0
+jupyter>=1.0.0

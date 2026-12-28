@@ -1,0 +1,35 @@
+# Datasets & raw photos (simpan di Google Drive / Hugging Face Private)
+Dataset V3/
+datasets/
+photo-dataset/
+baki_to_annotate/
+*.zip
+*.tar.gz
+*.cache
+
+# Training outputs & weights
+runs/
+val/
+weights/
+*.pt
+*.onnx
+*.engine
+
+# Python & virtual environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter & IDE
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.agents/
+AGENTS.md
+
+# Secrets & OS files
+.env
+.DS_Store
+Thumbs.db
